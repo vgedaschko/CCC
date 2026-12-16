@@ -15,7 +15,7 @@ A group presentation for *Cross-Cultural Communication* (Prof. Sabrina Hegner, H
 
 A **paper theatre**: one offline HTML file in which paper figures act out the chapter's three cases on a stage, one step per click. Vincenz built a first version himself (`reference/paper-theatre-v3.html`, 16 scenes, 73 steps). The rebuild keeps the idea and makes it visually stronger, with the content in a better order.
 
-Two other drafts exist and are **not** the base: a dark slide deck in `deck/` (built earlier in this repo) and a video with AI actors. They are sources of ideas only. Do not mix photorealistic footage into the theatre.
+Two other drafts exist and are **not** the base: an earlier dark slide deck and a video with AI actors. Neither is needed here. Do not mix photorealistic footage into the theatre.
 
 ## Who does what
 
@@ -98,9 +98,9 @@ Delivery plan that follows from this:
 
 - Vincenz stays at the laptop and clicks during Acts 2 and 3. If Agathe or Frankie stalls, the next click brings the next cue on stage, or Vincenz asks a question as if planned ("And what did Per do with all those replies?") instead of taking over. Agathe is unsure of her English.
 - Therefore each step carries one idea in a short card, and quotations are on stage so they can be read aloud.
-- Speaking texts for the earlier deck exist in `docs/02_speaking_texts.md` (two-presenter version). They must be rewritten for this script and three presenters once the script is approved, together with one page of rescue questions for Vincenz.
+- Speaking texts must be written for this script and three presenters once the script is approved, together with one page of rescue questions for Vincenz. (An earlier two-presenter version exists for the old deck; ask Vincenz if you want it.)
 
-Source checking: the book scan is Vincenz's own file and is **not** in the repository. Lines marked `✓` in the script were checked against it; lines marked `V3` come from his first version. Before the final build, the director asks Vincenz for the scan and checks every quotation in curly quotes once more.
+Source checking: the book scan and the lecture material are Vincenz's own files. On his computer they sit in the project folder next to `stage/`; they are never copied into project files or deliverables. Lines marked `✓` in the script were checked against the scan; lines marked `V3` come from his first version. Before the final build, the director checks every quotation in curly quotes against the scan once more.
 
 ## Speaking time (agreed plan)
 
@@ -115,7 +115,6 @@ Source checking: the book scan is Vincenz's own file and is **not** in the repos
 | Part 2 intro, team decision, managers, conclusion | Agathe | 4:00 |
 | Own culture, one example each | all three | 3 × 2:00 |
 
-The team plan is in `docs/team/CCC_presentation_plan_and_timeline.docx`.
 
 ## Open points for Vincenz
 
