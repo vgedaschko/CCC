@@ -1,0 +1,11 @@
+{
+  "name": "ccc-stage",
+  "private": true,
+  "description": "Paper theatre for the CCC talk: review tools for the director.",
+  "scripts": {
+    "review": "node tools/review.cjs DELIVERABLES/big-d-theatre.html"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}
